@@ -86,7 +86,7 @@ curl -X POST http://localhost:8000/predict \
 ```
 
 ```json
-{"predicted_load_mw": 40094.9, "model_version": "random-forest-v2-real-data"}
+{"predicted_load_mw": 67867.46, "model_version": "random-forest-v2-real-data"}
 ```
 
 Interactive API docs are available at `http://localhost:8000/docs`, or on the live service at https://grid-load-forecasting-ai.onrender.com/docs.
