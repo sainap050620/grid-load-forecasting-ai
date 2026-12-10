@@ -54,6 +54,17 @@ Requests outside realistic ranges are rejected with HTTP `422` before they reach
 | `day_of_week` | int | 0 (Mon) to 6 (Sun) |
 | `is_holiday` | int | 0 or 1 |
 
+## 📚 Dataset
+
+| | |
+|---|---|
+| **Load** | *Actual total load, Germany*, ENTSO-E Transparency Platform, via the [Open Power System Data](https://data.open-power-system-data.org/time_series/) "Time series" package (hourly, 2015-01 to 2020-09). License: CC BY 4.0 |
+| **Temperature** | [Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) historical weather API (ERA5 reanalysis), population-weighted mean of Berlin, Hamburg, Munich, Cologne, Frankfurt and Stuttgart. License: CC BY 4.0 |
+| **Holidays** | Nationwide German public holidays from the [`holidays`](https://pypi.org/project/holidays/) Python package |
+| **In this repo** | `data/de_load_hourly.csv` (50,400 rows), built by `data/fetch_data.py` |
+
+Please credit ENTSO-E, Open Power System Data and Open-Meteo if you reuse the data.
+
 ## 🚀 Quickstart
 
 ### Local
