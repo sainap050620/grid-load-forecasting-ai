@@ -6,7 +6,7 @@
 
 A containerised microservice that forecasts electricity grid demand (MW) from temperature and calendar features, the kind of short-term load estimate transmission system operators use for reserve balancing.
 
-> The model is trained on **synthetic** data that mimics German load patterns (daily cycle, weekend dip, temperature and holiday effects). The focus of this project is the **production setup** around the model: validation, testing, CI and containerisation.
+> The model is trained on **real data**: hourly German grid load (ENTSO-E), temperature (Open-Meteo) and public holidays, 2015–2020. The focus of this project is the **production setup** around the model: validation, testing, CI and containerisation.
 
 ## 🏗️ Architecture
 
