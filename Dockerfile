@@ -6,6 +6,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY src/ ./src/
+COPY data/de_load_hourly.csv ./data/de_load_hourly.csv
 
 # Pre-train the model during build so container starts fast
 RUN python -m src.model

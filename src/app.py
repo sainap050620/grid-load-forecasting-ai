@@ -38,5 +38,5 @@ def predict(payload: GridLoadInput):
     
     return GridLoadPrediction(
         predicted_load_mw=round(float(prediction), 2),
-        model_version="random-forest-v1"
+        model_version="random-forest-v2-real-data"
     )
